@@ -1,173 +1,191 @@
 <div align="center">
 
-```
-██████╗      █████╗ ██████╗ ██╗  ██╗██╗████████╗██╗   ██╗ █████╗ 
-██╔══██╗   ██╔══██╗██╔══██╗██║  ██║██║╚══██╔══╝╚██╗ ██╔╝██╔══██╗
-██║  ██║   ███████║██║  ██║███████║██║   ██║    ╚████╔╝ ███████║
-██║  ██║   ██╔══██║██║  ██║██╔══██║██║   ██║     ╚██╔╝  ██╔══██║
-██████╔╝██╗██║  ██║██████╔╝██║  ██║██║   ██║      ██║   ██║  ██║
-╚═════╝ ╚═╝╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝
-```
+<!-- HEADER BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:16213e&height=200&section=header&text=🌩️%20Adhitya's%20Cloud%20Verse&fontSize=42&fontColor=00d4ff&fontAlignY=38&desc=Where%20Code%20Meets%20Cloud%20•%20DevOps%20Engineer%20in%20Making&descAlignY=58&descSize=16&descColor=7ec8e3" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=700&lines=DevOps+Engineer+%7C+Cloud+Enthusiast+%F0%9F%9A%80;Azure+%7C+Docker+%7C+Kubernetes+%7C+Jenkins;Terraform+%7C+Ansible+%7C+CI%2FCD+Pipelines;Cognizant+%40+DevOps+Intern+%E2%9C%85;CGPA+9.0+%7C+Saveetha+Engineering)](https://git.io/typing-svg)
+<!-- TYPING ANIMATION -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=false&width=700&height=45&lines=☁️+Azure+%7C+Docker+%7C+Kubernetes+%7C+Jenkins;🔧+Terraform+%7C+Ansible+%7C+CI%2FCD+Pipelines;🚀+DevOps+Intern+→+Full-Time+@+Cognizant+✅;🎓+CGPA+8.26+%7C+Saveetha+Engineering+Chennai)](https://git.io/typing-svg)
+
+<br/>
+
+<!-- PROFILE VIEWS + FOLLOWERS -->
+![Profile Views](https://komarev.com/ghpvc/?username=Adhityadakarapu&color=00d4ff&style=flat-square&label=Profile+Views)
+[![GitHub followers](https://img.shields.io/github/followers/Adhityadakarapu?label=Followers&style=flat-square&color=00d4ff)](https://github.com/Adhityadakarapu)
 
 </div>
 
 ---
 
-## `$ cat about_me.yaml`
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
+
+## 👨‍💻 &nbsp;Hello World! I'm Adhitya
 
 ```yaml
-name        : "Dakarapu Adhitya"
-degree      : "B.Tech – Computer Science & Engineering"
-college     : "Saveetha School of Engineering, Chennai"
-cgpa        : "9.0 / 10  (2022 – 2026)"
-location    : "Andhra Pradesh, India"
-email       : "adhityad0166.sse@gmail.com"
-phone       : "+91 8520847708"
-
-role        : "Aspiring DevOps Engineer"
-offer       : "Full-Time @ Cognizant (Post 4-month DevOps Internship ✅)"
-
-currently_learning :
-  - Advanced Kubernetes & Helm
-  - GitHub Actions Workflows
-  - Azure AZ-104 (Certified ✅)
-
-motto       : "Automate everything. Break nothing. Learn always. 🚀"
+🧑 Name     : Dakarapu Adhitya
+🎓 Degree   : B.Tech – Computer Science & Engineering
+🏫 College  : Saveetha School of Engineering, Chennai
+📊 CGPA     : 8.26 / 10  (2022 – 2026)
+📍 Location : Andhra Pradesh, India
+💼 Offer    : Full-Time DevOps Engineer @ Cognizant ✅
+🎯 Mission  : Automate. Scale. Innovate.
 ```
+
+> *"In the cloud, every problem has a pipeline solution."* ☁️
+
+<br clear="right"/>
 
 ---
 
-## `$ ls -la ./tech-stack/`
+## ☁️ Cloud Universe — My Tech Stack
 
-### ☁️ Cloud & DevOps
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+<div align="center">
+
+### 🌐 Cloud Platforms
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🐳 Containerization & Orchestration
+### 🐳 Containers & Orchestration
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-### ⚙️ Infrastructure as Code & Automation
+### ⚙️ CI/CD & Automation
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+### 🏗️ Infrastructure as Code
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 ### 💻 Languages & Scripting
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white)
+![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### 🐧 Tools & Platforms
+### 🐧 Platforms & Monitoring
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
+</div>
+
 ---
 
-## `$ cat projects.log`
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
 
 ### 🎵 Synchronized Music Streaming Platform
-> Real-time music streaming with synchronized listening for multiple users
-> **Tech:** Docker · Git · Cloud Infrastructure
+Real-time multi-user music sync platform containerized and deployed on cloud infrastructure.
 
-### 🔄 CI/CD Pipeline Automation for Web Applications
-> Automated build, test & deploy pipeline — reduced manual intervention significantly
-> **Tech:** Jenkins · Git · Maven · Docker
+**Tech:** `Docker` `Git` `Cloud Infrastructure`
 
-### ☁️ Azure Infrastructure Provisioning & Automation
-> Provisioned Azure resources (VMs, Storage, VNets) using IaC concepts
-> **Tech:** Terraform · Ansible · Azure · Linux
+</td>
+<td width="50%">
+
+### 🔄 CI/CD Pipeline Automation
+Fully automated build → test → deploy pipeline. Eliminated manual intervention completely.
+
+**Tech:** `Jenkins` `Maven` `Docker` `Git`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### ☁️ Azure Infrastructure Provisioning
+Provisioned Azure VMs, Storage, VNets & Resource Groups using IaC principles from scratch.
+
+**Tech:** `Terraform` `Ansible` `Azure` `Linux`
+
+</td>
+<td width="50%">
+
+### 🌱 IoT Smart Irrigation System
+Automated crop watering using IoT soil moisture sensors — optimal water usage, zero waste.
+
+**Tech:** `IoT Sensors` `Automation` `Embedded`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
 ### 🧠 Research — Social Media Mental Health Prediction
-> ML-based prediction of mental health disorders using Support Vector Regression
-> **Tech:** Python · Machine Learning · SVM · SVR
+Predicted mental health disorders from social media data using Support Vector Regression vs ML algorithms.
 
-### 🌱 IoT-Based Smart Irrigation System
-> Automated plant watering using IoT soil moisture sensors for optimal water usage
-> **Tech:** IoT Sensors · Automation
+**Tech:** `Python` `SVR` `Machine Learning` `Data Analysis`
 
----
-
-## `$ cat certifications.txt`
-
-```
-[✅] Microsoft Azure Fundamentals        — AZ-900
-[✅] Microsoft Azure Administrator       — AZ-104
-[✅] Oracle MySQL & Java Certified       — Oracle       | Jul 2025
-[✅] IoT & Software Testing              — NPTEL        | Apr 2025
-[✅] Introduction to Java                — Accenture    | Aug 2024
-```
+</td>
+</tr>
+</table>
 
 ---
 
-## `$ cat achievements.md`
-
-```
-🏆  Full-Time Offer @ Cognizant after 4-month DevOps Internship
-☁️  Hands-on Azure: VMs · Storage · VNets · Resource Groups
-🔧  Real-world CI/CD · Docker · IaC · Cloud DevOps experience
-🎤  Team Head — Inter-College Technical Event "SIMAM" 2025 & 2026
-📊  Presented at Cloud & DevOps seminars & knowledge-sharing sessions
-```
-
----
-
-## `$ git log --stats`
+## 🏆 Achievements & Certifications
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adhityadakarapu&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=ffffff)
+|  | Achievement |
+|---|---|
+| 🏢 | **Full-Time Offer @ Cognizant** — Post successful 4-month DevOps Internship |
+| ☁️ | **Hands-on Azure** — VMs · Storage Accounts · VNets · Resource Groups |
+| 🎤 | **Team Head** — Inter-College Technical Event *SIMAM* (2025 & 2026) |
+| 📊 | Cloud & DevOps knowledge sessions — CI/CD · IaC · Containerization |
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Adhityadakarapu&theme=chartreuse-dark&hide_border=true&background=0D1117&stroke=00FF41&ring=00FF41&fire=FF6B35&currStreakLabel=00FF41)
+</div>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adhityadakarapu&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=ffffff)
+<br/>
+
+<div align="center">
+
+![AZ-900](https://img.shields.io/badge/AZ--900-Microsoft_Azure_Fundamentals-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
+![AZ-104](https://img.shields.io/badge/AZ--104-Azure_Administrator_Associate-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-MySQL_%26_Java_Certified-F80000?style=flat-square&logo=oracle&logoColor=white)
+![NPTEL](https://img.shields.io/badge/NPTEL-IoT_%26_Software_Testing-orange?style=flat-square)
+![Accenture](https://img.shields.io/badge/Accenture-Introduction_to_Java-A100FF?style=flat-square&logo=accenture&logoColor=white)
 
 </div>
 
 ---
 
-## `$ cat roadmap.sh`
-
-```
-                     🗺️  DEVOPS CAREER ROADMAP
-
-  [✅ Linux]──▶[✅ Git & GitHub]──▶[✅ Java & SQL]──▶[✅ Docker]
-                                                            │
-                                                            ▼
-              [✅ Jenkins CI/CD]◀──[✅ Azure Cloud]◀──[✅ Kubernetes]
-                      │
-                      ▼
-        [✅ Terraform IaC]──▶[✅ Ansible]──▶[✅ Splunk Monitoring]
-                                                      │
-                                                      ▼
-                                      [🎯 DevOps Engineer @ Cognizant]
-```
-
----
-
-## `$ netstat -connect`
+## 📊 GitHub Analytics
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dakarapu-aditya-ab16a129b/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adhityadakarapu)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Adhityadakarapu.github.io)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adhityad0166.sse@gmail.com)
+<img src="https://github-readme-stats.vercel.app/api?username=Adhityadakarapu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&border_radius=10" height="165"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adhityadakarapu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9&border_radius=10" height="165"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Adhityadakarapu&theme=tokyonight&hide_border=true&background=0D1117&stroke=00d4ff&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff" width="49%"/>
 
 </div>
 
 ---
 
-## `$ ./activity_graph.sh`
+## 📈 Contribution Graph
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adhityadakarapu&theme=high-contrast&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Adhityadakarapu&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff&hide_border=true&radius=8)
+
+</div>
+
+---
+
+## 🌐 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dakarapu_Adhitya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dakarapu-aditya-ab16a129b/)
+[![GitHub](https://img.shields.io/badge/GitHub-Adhityadakarapu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Adhityadakarapu)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Adhityadakarapu.github.io)
+[![Gmail](https://img.shields.io/badge/Gmail-adhityad0166.sse@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adhityad0166.sse@gmail.com)
 
 </div>
 
@@ -175,14 +193,6 @@ motto       : "Automate everything. Break nothing. Learn always. 🚀"
 
 <div align="center">
 
-```
-> session_end
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  Thanks for visiting! Let's build & deploy together 🚀
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Connection closed.
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=Adhityadakarapu&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0D1117&height=120&section=footer&text=Thanks+for+visiting+Adhitya's+Cloud+Verse+🌩️&fontSize=18&fontColor=00d4ff&fontAlignY=65" width="100%"/>
 
 </div>
